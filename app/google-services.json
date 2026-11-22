@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "920652934392",
+    "project_id": "cupidarrow-13e01",
+    "storage_bucket": "cupidarrow-13e01.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:920652934392:android:2bf0ad995ae2fd34821f0d",
+        "android_client_info": {
+          "package_name": "com.example.cupidarrow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCz4896WgrqGDBFaswASDmrf8jVGL670lw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
